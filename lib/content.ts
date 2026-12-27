@@ -2,6 +2,18 @@ import type { CaseProject } from "@/components/CaseCard";
 
 export const caseProjects: CaseProject[] = [
   {
+    name: "Dononman",
+    tagline: "The tailor comes to you.",
+    description:
+      "Website for a Mumbai custom tailoring brand that fits customers at home or in the office. It walks through the tailoring range, the fitting process, fabrics and pricing, and leads to a home fitting request.",
+    liveUrl: "https://dononman-preview.vercel.app/",
+    category: "Retail",
+    industry: "Custom Tailoring",
+    year: "2026",
+    tags: ["Retail", "Custom Tailoring", "Lead Generation"],
+    image: "/projects/dononman.jpg",
+  },
+  {
     name: "The Autocops",
     tagline: "Pre-owned luxury cars, priced openly.",
     description:
